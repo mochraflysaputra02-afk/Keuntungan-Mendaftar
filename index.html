@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SPMB Ulul Albab</title>
+<style>
+ body {
+   font-family: Arial, sans-serif;
+   background-color: #e6f5e6;
+   margin: 0;
+ }
+ header {
+   background-color: #2e8b57;
+   color: white;
+   padding: 20px;
+   text-align: center;
+ }
+ .hero img { width:100%; height:auto; }
+ .container { padding: 20px; }
+ .highlight { background:#a7e3a7; padding:15px; border-radius:8px; margin:20px 0; }
+ .gallery { display:flex; flex-wrap:wrap; gap:10px; }
+ .gallery img { width:32%; border-radius:8px; }
+ footer { background:#2e8b57; color:white; text-align:center; padding:10px; margin-top:20px; }
+</style>
+</head>
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slide');
+
+setInterval(() => {
+  slides[index].style.display = "none";
+  index = (index + 1) % slides.length;
+  slides[index].style.display = "block";
+}, 3000);
+</script>
+<body>
+<nav style="background:#1f6d44;color:white;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;">
+  <h2>SPMB ULUL ALBAB</h2>
+  <button style="background:white;color:#1f6d44;padding:10px 15px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;">
+    Daftar Sekarang
+  </button>
+</nav>
+<header>
+<h1>SPMB ULUL ALBAB</h1>
+<p>Daftar Sekarang & Raih Banyak Keuntungan!</p>
+</header>
+<div class="slider">
+  <img src="/mnt/data/AAGVtcZw2Jk_1764735331749.png" class="slide active" style="width:100%;border-radius:10px;" />
+  <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.49.jpeg" class="slide" style="display:none;width:100%;border-radius:10px;" />
+  <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.50 (3).jpeg" class="slide" style="display:none;width:100%;border-radius:10px;" />
+</div>
+<div class="container">
+ <div class="highlight">
+   <h2>Promo & Keuntungan Pendaftaran:</h2>
+   <ul>
+     <li><strong>DISKON Pelunasan</strong> biaya pendidikan!</li>
+     <li><strong>GRATIS Bimbingan Qiroah Qur'an 30 Juz Bersanad</strong> (Riwayat Imam Hafsh & Syu'bah)</li>
+     <li><strong>GRATIS Biaya Pendaftaran</strong> Program Affiliator SPMB UA</li>
+     <li><strong>FREE Souvenir Menarik</strong> untuk pendaftar baru</li>
+   </ul>
+ </div>
+
+ <h2>Galeri Kegiatan Siswa</h2>
+ <div class="gallery">
+   <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.49.jpeg" alt="kegiatan 1" />
+   <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.50 (3).jpeg" alt="kegiatan 2" />
+   <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.52 (1).jpeg" alt="kegiatan 3" />
+   <img src="/mnt/data/WhatsApp Image 2025-11-18 at 11.27.52.jpeg" alt="kegiatan 4" />
+ </div>
+</div>
+<footer>
+ <p>SPMB Ulul Albab - Mencetak Generasi Qur'ani & Berprestasi</p>
+</footer>
+</body>
+</html>
